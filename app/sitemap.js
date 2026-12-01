@@ -7,6 +7,7 @@ const routes = [
   { path: "/car-paint-and-scratch-remover-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-bumper-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-roof-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/services/car-door-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/car-service/car-smart-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-pdr-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/paintless-dent-repair-dubai", priority: 0.8, changeFrequency: "monthly" },
