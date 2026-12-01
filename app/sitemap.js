@@ -5,6 +5,7 @@ const routes = [
   { path: "/about-us", priority: 0.7, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly" },
   { path: "/car-paint-and-scratch-remover-dubai", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/full-car-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-bumper-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-roof-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-door-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
