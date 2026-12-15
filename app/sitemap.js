@@ -11,6 +11,8 @@ const routes = [
   { path: "/services/car-door-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-bonnet-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-dash-camera-installation-dubai", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/services/car-android-screen-dubai", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/services/car-speaker-upgrade-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/accessories/alloygator-rim-protector-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/car-service/car-smart-painting-dubai", priority: 0.8, changeFrequency: "monthly" },
   { path: "/services/car-pdr-dubai", priority: 0.8, changeFrequency: "monthly" },
