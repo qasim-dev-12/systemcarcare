@@ -415,7 +415,7 @@ const CONTENT_HTML = `<div id="content" class="site-content">
 	</div> <!-- ast-container -->
 	</div>`;
 
-const ROOF_TITLE = "Car Roof Painting Dubai | Gloss Black, Matte & Colour Match | System X";
+const ROOF_TITLE = "Car Roof Painting Dubai | Gloss Black & Matte | System X";
 const ROOF_DESCRIPTION = "Restore or customise your car roof with professional car roof painting in Al Quoz, Dubai. Choose colour matching, gloss black, matte and custom finishes. Contact System X Car Care for a quote.";
 
 export const metadata = {

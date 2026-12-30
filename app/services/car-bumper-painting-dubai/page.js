@@ -456,7 +456,7 @@ const CONTENT_HTML = `<div id="content" class="site-content">
 	</div> <!-- ast-container -->
 	</div>`;
 
-const BUMPER_TITLE = "Car Bumper Painting Dubai | Scratch Repair & Colour Matching | System X";
+const BUMPER_TITLE = "Car Bumper Painting in Dubai | Color Matching | System X";
 const BUMPER_DESCRIPTION = "Need car bumper painting in Dubai? System X Car Care in Al Quoz offers bumper repainting, scratch repair, colour matching and custom finishes. Request a quote.";
 
 export const metadata = {
